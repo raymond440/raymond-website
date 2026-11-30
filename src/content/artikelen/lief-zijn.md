@@ -10,7 +10,7 @@ concept: false
 
 In oktober 2022 waren we met ons gezin een midweek in Wenen. Het was geen makkelijk jaar, want we waren Hotel Wonderland aan het afsluiten, en ik had die week nodig om er even uit te zijn. Op een avond keek ik omhoog en stond het daar, heel groot op een kale gevel, in witte lampjes: BE KIND.
 
-![Een gebouw in Wenen bij avond, met in witte lampjes de woorden BE KIND op de gevel.](../../assets/lief-zijn-wenen.jpg)
+![Een gebouw in Wenen bij avond, met in witte lampjes de woorden BE KIND op de gevel.](../../assets/lief-zijn-wenen.jpg)*Wenen, oktober 2022.*
 
 Ik maakte een foto en dacht: als ik ooit een grote banner naast de snelweg krijg, zet ik dit erop. Niet omdat ik het daar bedacht. Het stond er gewoon, groot en zonder uitleg, en het was iets wat ik allang vond.
 

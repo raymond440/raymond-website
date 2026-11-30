@@ -389,8 +389,16 @@ h1 .markeer { background-size: 100% 60%; background-position: center 66%; }
 .prose blockquote p { margin: 0; }
 .prose strong { font-weight: 700; }
 .prose .uitgelicht { display: block; }
-/* foto in een artikel: staand beeld blijft smaller dan de kolom, geen kader of schaduw */
-.prose img { display: block; width: 100%; max-width: 440px; height: auto; margin: 2rem 0; }
+/* foto in een artikel: een geplakte foto (zoals Foto.astro, variant rechts) naast de tekst.
+   In Markdown: ![alt](../../assets/x.jpg)*Onderschrift.* als eigen alinea. */
+.prose p:has(> img) { position: relative; float: right; width: min(44%, 19rem); background: var(--papier); border: 1px solid var(--zand); padding: 12px 12px 0; margin: 0.4rem -0.5rem 1.4rem 2rem; transform: rotate(2.2deg); transition: transform 0.4s ease; }
+.prose p:has(> img):hover { transform: rotate(1deg); }
+.prose p:has(> img)::before { content: ""; position: absolute; top: -11px; left: 30%; width: 80px; height: 24px; background: var(--tape); transform: rotate(-6deg); clip-path: polygon(3% 8%, 12% 0, 25% 7%, 40% 1%, 55% 6%, 70% 0, 85% 7%, 97% 2%, 100% 90%, 88% 100%, 72% 93%, 58% 100%, 42% 94%, 28% 100%, 14% 93%, 0 98%); }
+.prose p:has(> img) img { display: block; width: 100%; height: auto; }
+.prose p:has(> img) em { display: block; font-family: var(--speels); font-style: normal; font-weight: 500; font-size: 23px; line-height: 27px; color: var(--inkt); padding: 0.55rem 0.25rem 0.75rem; transform: rotate(0.6deg); }
+.prose h2 { clear: both; }
+@media (prefers-reduced-motion: reduce) { .prose p:has(> img) { transition: none; } }
+@media (max-width: 700px) { .prose p:has(> img) { float: none; width: auto; max-width: 20rem; margin: 1.75rem auto 2.25rem; padding: 8px 8px 0; } }
 .artikel-intro-regel { margin: 0 0 2rem; }
 
 /* inhoudsopgave bij een artikel met subtitels */
