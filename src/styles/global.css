@@ -389,6 +389,8 @@ h1 .markeer { background-size: 100% 60%; background-position: center 66%; }
 .prose blockquote p { margin: 0; }
 .prose strong { font-weight: 700; }
 .prose .uitgelicht { display: block; }
+/* foto in een artikel: staand beeld blijft smaller dan de kolom, geen kader of schaduw */
+.prose img { display: block; width: 100%; max-width: 440px; height: auto; margin: 2rem 0; }
 .artikel-intro-regel { margin: 0 0 2rem; }
 
 /* inhoudsopgave bij een artikel met subtitels */
