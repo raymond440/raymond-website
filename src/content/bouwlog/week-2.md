@@ -34,7 +34,7 @@ Snel bouwen heeft een keerzijde. Je bouwt net zo snel de verkeerde kant op.
 
 ## Wat ik zelf doe.
 
-De dertig mails schrijf ik zelf. Elk woord. Een machine kan een site bouwen. Een vraag stellen aan iemand die 's ochtends met een pen klaarzit, dat doe ik liever zelf. De eerste week is klaar. Daarna blijf ik steeds een week voor. Wie meedoet, krijgt van mij een pen en een kaartje met de post. Ook dat kost niets.
+De dertig mails schrijf ik zelf. Elk woord. Een machine kan een site bouwen. Een vraag stellen aan iemand die 's ochtends met een pen klaarzit, dat doe ik liever zelf. De eerste week is klaar. Daarna blijf ik steeds een week voor.
 
 En ik kocht voor het eerst echt iets in. Vier notitieboeken van Atoma, van leer, met ringen. Niet veertig. Ik wil eerst zien wat mensen ermee doen. Volgende week komen ze binnen.
 
