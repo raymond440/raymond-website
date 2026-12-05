@@ -22,6 +22,22 @@ Jaren later, bij srprs.me, moest ik er weer aan denken. Daar heb ik de tekst lat
 
 Ter ere van iedereen die zich daarin herkent, eindig ik met de tekst die erop stond.
 
-<!-- SONGTEKST: plak hieronder de tekst van Born to Be Wild. Zet aan het eind van elke regel een backslash (\), behalve aan het eind van een strofe. Laat een lege regel tussen de strofen. Haal daarna deze opmerking weg. -->
+Get your motor runnin'
+Head out on the highway
+Looking for adventure
+In whatever comes our way
+
+Yeah, darlin', go and make it happen
+Take the world in a love embrace
+Fire all of your guns at once
+And explode into space
+
+Like a true nature's child
+We were born, born to be wild
+We can climb so high
+I never wanna die
+
+Born to be wild
+Born to be wild
 
 *Born to Be Wild, Steppenwolf (1968). Tekst en muziek: Mars Bonfire.*
