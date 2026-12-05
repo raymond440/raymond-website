@@ -9,6 +9,9 @@ const ode = await laadOde();
 const lijst = await artikelen();
 // stukken die bij een ander artikel horen (zoals een eerder verschenen stuk), op datum
 const bijArtikel = lijst.filter((a) => a.data.hoort_bij && lijst.some((x) => x.id === a.data.hoort_bij));
+// eerder verschenen stukken krijgen een eigen blok; nieuwe stukken bij een artikel staan onder dat artikel
+const eerder = bijArtikel.filter((a) => a.data.verschenen);
+const onder = (id: string) => bijArtikel.filter((a) => !a.data.verschenen && a.data.hoort_bij === id);
 const aantal = (n: number) => (n === 0 ? 'nog niets' : n === 1 ? '1 stuk' : `${n} stukken`);
 ---
 <Basis titel="Verder geschreven" beschrijving="Alles wat ik schreef naar aanleiding van de ode aan onbevangenheid, per deel, met de plek waar het begon." actief="verder">
@@ -51,7 +54,13 @@ const aantal = (n: number) => (n === 0 ? 'nog niets' : n === 1 ? '1 stuk' : `${n
                         <p class="omschrijving">{t.omschrijving}</p>
                         <p class="bij">Bij <a href={`/onbevangen/#${d.id}`}>{kleineLetter(d.titel)}</a></p>
                       </li>
-                    ))}
+                    )).concat(d.deelTakken.flatMap((t) => onder(t.id).map((s) => (
+                      <li>
+                        <a class="tak" href={`/artikelen/${s.id}/`}>{s.data.titel}</a>
+                        <p class="omschrijving">{s.data.beschrijving}</p>
+                        <p class="bij">Bij <a href={`/artikelen/${t.id}/`}>{kleineLetter(t.titel)}</a></p>
+                      </li>
+                    ))))}
                     {d.onderdelen.flatMap((o) =>
                       o.takken.map((t) => (
                         <li>
@@ -59,7 +68,13 @@ const aantal = (n: number) => (n === 0 ? 'nog niets' : n === 1 ? '1 stuk' : `${n
                           <p class="omschrijving">{t.omschrijving}</p>
                           <p class="bij">Bij <a href={`/onbevangen/#${o.id}`}>{kleineLetter(o.titel)}</a></p>
                         </li>
-                      )),
+                      )).concat(o.takken.flatMap((t) => onder(t.id).map((s) => (
+                        <li>
+                          <a class="tak" href={`/artikelen/${s.id}/`}>{s.data.titel}</a>
+                          <p class="omschrijving">{s.data.beschrijving}</p>
+                          <p class="bij">Bij <a href={`/artikelen/${t.id}/`}>{kleineLetter(t.titel)}</a></p>
+                        </li>
+                      )))),
                     )}
                   </ul>
                 )}
@@ -68,12 +83,12 @@ const aantal = (n: number) => (n === 0 ? 'nog niets' : n === 1 ? '1 stuk' : `${n
           ))}
         </div>
 
-        {bijArtikel.length > 0 && (
+        {eerder.length > 0 && (
           <section class="perdeel eerder">
             <div class="perdeel-inhoud">
               <p class="label">Eerder verschenen</p>
               <ul class="takjes">
-                {bijArtikel.map((a) => (
+                {eerder.map((a) => (
                   <li>
                     <a class="tak" href={`/artikelen/${a.id}/`}>{a.data.titel}</a>
                     <p class="omschrijving">{a.data.beschrijving}</p>
