@@ -133,6 +133,10 @@ nav a:hover, nav a[aria-current="page"] { text-decoration: underline 2px var(--z
 .vooraf-kop { color: var(--gedempt); margin: 0 0 0.7rem; }
 .vooraf p:not(.label):not(.vooraf-naam) { font-style: italic; font-size: 19px; line-height: 30px; margin: 0 0 0.85rem; }
 .vooraf-naam { font-family: var(--speels); font-weight: 500; font-size: 37px; line-height: 44px; margin: 0.2rem 0 0; }
+.vooraf-handtekening { display: block; width: min(55%, 13rem); height: auto; margin: 0.6rem 0 0 -0.4rem; }
+/* De onderdelen van de ode (###) houden hun anker, maar staan in de tekst als een rustige witregel met drie stipjes in plaats van een tussenkop. */
+.ode .deel h3 { position: relative; height: 1.2rem; margin: 1.9rem 0 1.5rem; overflow: hidden; font-size: 0; line-height: 0; color: transparent; scroll-margin-top: 2rem; }
+.ode .deel h3::after { content: "· · ·"; position: absolute; left: 0; top: 0; font-family: var(--serif); font-size: 24px; line-height: 1.2rem; letter-spacing: 0.15em; color: var(--gedempt); }
 .deel { padding-top: 1.5rem; }
 .deel + .deel { margin-top: 2.5rem; }
 .deel-nr { color: var(--gedempt); margin: 0 0 0.25rem; }
