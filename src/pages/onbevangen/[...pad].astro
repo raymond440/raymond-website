@@ -17,13 +17,15 @@ const items = [
     id: d.id,
     nr: d.nr,
     titel: d.titel.replace(/\.$/, ''),
+    aantal: d.deelTakken.length,
+    kinderen: d.onderdelen.map((o) => ({ id: o.id, titel: o.titel.replace(/\.$/, ''), aantal: o.takken.length })),
   })),
 ];
 ---
 <Basis titel={ode.titel.replace(/\.$/, '')} beschrijving={ode.beschrijving} actief="onbevangen" breed ogId="onbevangen" type="article">
   <div class="ode">
     <div class="master" id="master">
-      <Inhoud items={items} beginLabel="Vooraf" eersteActief />
+      <Inhoud items={items} beginLabel="Vooraf" eersteActief legenda={ode.aantalTakken > 0} />
 
       <article class="artikel" id="top">
         <Kruimel items={[{ label: 'Onbevangen' }]} />
