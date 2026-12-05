@@ -2,7 +2,9 @@
 titel: "De voorkant was van ons."
 datum: 2026-12-05T12:22:00+01:00
 beschrijving: "Over mijn eerste businessplan, met Born to Be Wild van Steppenwolf op de voorkant."
-hoort_bij: businessplannen-zijn-voor-anderen
+hoort_bij: beginnen-voor-het-weten
+brug: "Een businessplan helpt daar niet bij."
+kantlijn: "Over mijn eerste businessplan, met Born to Be Wild op de voorkant."
 concept: false
 ---
 
