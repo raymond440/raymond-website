@@ -2,7 +2,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { toonConcepten } from '../site';
 
 // De bouwlog loopt elke vrijdag door, zonder einddatum (besluit van 25 november 2026).
-// De winkel van Stilschrift opent op dinsdag 5 januari 2027; Dertig bladzijden is al open.
+// Dertig bladzijden is open. De winkel op 5 januari 2027 gaat niet door (week 4, 10 december 2026): niets te koop, geen datum.
 
 export type Week = CollectionEntry<'bouwlog'>;
 
