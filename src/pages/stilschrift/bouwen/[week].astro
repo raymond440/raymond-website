@@ -5,7 +5,7 @@ import Inhoud from '../../../components/Inhoud.astro';
 import Kruimel from '../../../components/Kruimel.astro';
 import Reageren from '../../../components/Reageren.astro';
 import Foto from '../../../components/Foto.astro';
-import { weken, slug, adres, volgendeVrijdag, dagDatum, foto, knipFoto, type Week } from '../../../lib/bouwlog';
+import { weken, slug, adres, volgendeVrijdag, foto, knipFoto, type Week } from '../../../lib/bouwlog';
 
 export async function getStaticPaths() {
   const lijst = await weken();
@@ -58,7 +58,7 @@ const volgendeDatum = volgendeVrijdag(d.date);
           {(volgende || volgendeDatum) && (
             <div>
               <span class="label">Volgende week</span>
-              {volgende ? <a class="tt" href={adres(volgende)}>{volgende.data.title}</a> : <span class="tt stil">{dagDatum(volgendeDatum!)}</span>}
+              {volgende ? <a class="tt" href={adres(volgende)}>{volgende.data.title}</a> : <span class="tt stil">Volgende vrijdag</span>}
             </div>
           )}
         </nav>
